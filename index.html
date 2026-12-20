@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#091e20">
+<title>LOLO Wrapped 2026 · Valle Hermoso</title>
+<meta name="description" content="Un año de turismo, innovación y experiencias compartidas.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app" id="app">
+ <header class="top">
+   <div class="brand"><span class="mark">LOLO<span>.</span></span><span class="edition">WRAPPED<br>2026</span></div>
+   <div class="municipio">Valle Hermoso<span> · </span>Córdoba</div>
+   <div class="top-actions"><a href="#informe" class="top-report" id="topReport">Informe</a><button id="chaptersBtn" class="pill" aria-haspopup="dialog"><span class="list-icon">☷</span> <span>Capítulos</span></button></div>
+ </header>
+ <section class="player" aria-label="Presentación interactiva">
+   <div class="progress" id="progress" aria-label="Avance de capítulos"></div>
+   <div class="chapter-line"><span id="chapterNo">01 / 15</span><span id="chapterTitle">Bienvenida</span><span id="time">0:00 / 4:32</span></div>
+   <div class="stage" id="stage">
+     <video id="film" playsinline preload="metadata" aria-label="LOLO Wrapped 2026">
+     </video>
+     <div class="welcome" id="welcome">
+       <video id="intro" autoplay muted loop playsinline poster="poster.jpg" src="apertura.mp4" aria-hidden="true"></video>
+       <div class="hero-shade"></div>
+       <div class="welcome-content">
+         <p class="location">VALLE HERMOSO · CÓRDOBA</p>
+         <h1>LOLO<br><em>Wrapped</em> <span>2026</span></h1>
+         <p class="lead">Un año de historias compartidas.</p>
+         <button id="start" class="primary"><span>▶</span> Comenzar experiencia</button>
+         <p class="hint">15 capítulos · 4 min 32 s · Con sonido</p>
+       </div>
+     </div>
+     <div class="overlay" id="notice" hidden role="status"><div><p id="noticeText">Cargando presentación…</p><button class="pill" id="retry" hidden>Reintentar</button></div></div>
+     <div class="ending" id="ending" hidden>
+       <div><img src="marca.png" alt="Valle Hermoso"><h2>¡Gracias!</h2><p>Sigamos descubriendo Valle Hermoso juntos.</p><div class="ending-actions"><button id="endReport" class="primary">Ver informe y visión 2027</button><button id="restart" class="pill">↻ Volver a ver</button><button id="endMenu" class="pill">Capítulos</button></div></div>
+     </div>
+     <button id="leftZone" class="zone left" aria-label="Capítulo anterior" title="Capítulo anterior"><span>‹</span></button>
+     <button id="rightZone" class="zone right" aria-label="Capítulo siguiente" title="Capítulo siguiente"><span>›</span></button>
+   </div>
+   <footer class="controls">
+     <div class="navigation">
+       <button class="icon" id="prev" aria-label="Capítulo anterior" title="Anterior (←)">‹</button>
+       <button class="play" id="play" aria-label="Reproducir" title="Reproducir o pausar (espacio)">▶</button>
+       <button class="icon" id="next" aria-label="Capítulo siguiente" title="Siguiente (→)">›</button>
+     </div>
+     <div class="guide">← → para recorrer · Espacio para pausar</div>
+     <div class="settings">
+        <button id="cc" class="icon cc" aria-label="Activar subtítulos" aria-pressed="false" title="Subtítulos">CC</button>
+        <button id="mute" class="icon" aria-label="Silenciar" title="Silenciar (M)">♪</button>
+        <input id="volume" type="range" min="0" max="1" step=".05" value="1" aria-label="Volumen">
+        <button id="full" class="icon" aria-label="Pantalla completa" title="Pantalla completa (F)">⛶</button>
+     </div>
+   </footer>
+ </section>
+ <footer class="credit"><span>Un año juntos. Miles de historias.</span><span>Turismo e innovación · Valle Hermoso</span></footer>
+</main>
+<section class="institutional" id="informe" aria-labelledby="reportTitle">
+ <div class="institutional-hero">
+  <div class="institutional-copy">
+   <span class="section-kicker">VALLE HERMOSO · BALANCE 2026</span>
+   <h2 id="reportTitle" tabindex="-1">Un año de resultados.<br><em>Un futuro por construir.</em></h2>
+   <p>LOLO acerca a cada visitante la información que necesita, conecta con la oferta turística local y evoluciona con las necesidades del municipio.</p>
+   <div class="report-actions"><a class="primary" href="LOLO-Informe-Ejecutivo-2026.pdf" download>Descargar informe ejecutivo (PDF)</a><a class="secondary" href="#opinion">Compartir tu opinión</a></div>
+  </div>
+  <div class="institutional-visual"><img src="cierre.jpg" alt="Lolo sobre las sierras de Valle Hermoso"></div>
+ </div>
+ <div class="report-body">
+  <div class="report-heading"><div><span class="section-kicker">IMPACTO ACUMULADO</span><h3>Una presencia que crece</h3></div><span class="period">Diciembre 2024 al 19/12/2026</span></div>
+  <div class="metric-row">
+   <article><strong>16.491</strong><span>Mensajes intercambiados</span></article>
+   <article><strong>1.168</strong><span>Contactos únicos</span></article>
+   <article><strong>1.862</strong><span>Conversaciones</span></article>
+  </div>
+  <div class="report-heading annual"><div><span class="section-kicker">RESULTADOS 2026</span><h3>Más valor para el destino</h3></div><span class="period">1/01 al 19/12/2026</span></div>
+  <div class="results-grid">
+   <article><strong>92</strong><h4>Registros de eventos</h4><p>Una agenda turística inteligente que reúne fechas, horarios, ubicaciones y costos. Incluye actualizaciones y actividades con varias fechas.</p></article>
+   <article><strong>537</strong><h4>Recomendaciones</h4><p>Experiencias acercadas a 196 destinatarios únicos según sus intereses.</p></article>
+   <article><strong>+40,5 %</strong><h4>Respuestas rápidas</h4><p>Aumento relativo de la proporción de respuestas en menos de 10 segundos en el segundo semestre.</p></article>
+   <article><strong>41</strong><h4>Cambios técnicos</h4><p>Innovación continua en inteligencia artificial, seguridad, infraestructura y conectividad.</p></article>
+  </div>
+  <div class="insight"><span class="insight-number">109</span><div><h4>Conversaciones sobre alojamientos</h4><p>Una señal concreta de interés turístico local. LOLO ayuda a orientar consultas sobre dónde alojarse, qué visitar y cómo disfrutar Valle Hermoso.</p></div></div>
+  <p class="source-note">Fuente: indicadores de LOLO obtenidos de Supabase y registros técnicos de la edición 2026, con corte al 19/12/2026. Las conversaciones por categoría pueden incluir varios temas.</p>
+  <div class="vision" id="vision">
+   <span class="section-kicker">VISIÓN 2027</span><h3>Sigamos mejorando la experiencia turística</h3><p class="section-intro">Cuatro líneas de evolución para definir junto al municipio, con el objetivo de fortalecer la atención, la promoción y la planificación turística.</p>
+   <div class="vision-grid">
+    <article><span class="vision-icon">◉</span><h4>Inteligencia turística</h4><p>Transformar consultas e intereses en información útil para orientar decisiones, planificar y comunicar.</p></article>
+    <article><span class="vision-icon">⌂</span><h4>Prestadores y oferta local</h4><p>Explorar nuevas formas de conectar a visitantes con alojamientos, comercios y experiencias.</p></article>
+    <article><span class="vision-icon">◇</span><h4>Experiencias digitales</h4><p>Impulsar recorridos interactivos, propuestas de gamificación y nuevas formas de descubrir el destino.</p></article>
+    <article><span class="vision-icon">↻</span><h4>Mejora continua</h4><p>Profundizar la personalización, el rendimiento y la actualización de la información de LOLO.</p></article>
+   </div>
+  </div>
+  <div class="feedback" id="opinion">
+   <div><span class="section-kicker">EVALUACIÓN INSTITUCIONAL</span><h3>Tu opinión ayuda a definir el próximo capítulo.</h3><p>Nos interesa conocer tu experiencia y las necesidades del municipio. Tus respuestas son voluntarias y se registran de manera privada para orientar las próximas mejoras.</p><p class="privacy-note">No solicitamos nombre, correo ni información personal. Evitá incluir datos sensibles en tus comentarios.</p></div>
+   <form id="feedbackForm">
+    <label for="role">¿Desde qué área nos compartís tu opinión? <small>(opcional)</small></label>
+    <select id="role" name="role"><option value="">Seleccioná una opción</option><option value="direccion">Dirección / autoridades</option><option value="turismo">Turismo</option><option value="equipo_municipal">Equipo municipal</option><option value="otro">Otra área</option></select>
+    <fieldset><legend>¿Cómo evaluás el servicio de LOLO durante 2026?</legend><div class="rating" data-rating="service_rating"></div><div class="rating-scale"><span>Muy insatisfecho</span><span>Muy satisfecho</span></div></fieldset>
+    <fieldset><legend>¿Cuánto valor considerás que aporta al turismo local?</legend><div class="rating" data-rating="value_rating"></div><div class="rating-scale"><span>Poco valor</span><span>Mucho valor</span></div></fieldset>
+    <fieldset><legend>¿Qué te gustaría priorizar en 2027? <small>(opcional)</small></legend><div class="chips">
+     <label><input type="checkbox" name="priorities" value="agenda"><span>Agenda turística</span></label>
+     <label><input type="checkbox" name="priorities" value="personalizacion"><span>Atención personalizada</span></label>
+     <label><input type="checkbox" name="priorities" value="analitica"><span>Datos para gestión</span></label>
+     <label><input type="checkbox" name="priorities" value="prestadores"><span>Prestadores locales</span></label>
+     <label><input type="checkbox" name="priorities" value="experiencias"><span>Experiencias digitales</span></label>
+    </div></fieldset>
+    <label for="suggestion">¿Qué podemos mejorar o incorporar? <small>(opcional)</small></label>
+    <textarea id="suggestion" name="suggestion" maxlength="1200" rows="4" placeholder="Contanos qué te gustaría ver en LOLO…"></textarea>
+    <button class="primary" id="sendFeedback" type="submit">Enviar mi opinión</button><p id="feedbackStatus" class="feedback-status" role="status" aria-live="polite"></p>
+   </form>
+  </div>
+  <div class="final-call"><h3>Sigamos descubriendo Valle Hermoso juntos.</h3><p>Gracias por permitir que LOLO sea parte de esta historia.</p><a class="secondary" href="#app">Volver al Wrapped</a></div>
+ </div>
+</section>
+
+<dialog id="chapterDialog" aria-labelledby="menuHeading">
+ <header><div><p>LOLO WRAPPED 2026</p><h2 id="menuHeading">Explorá el año</h2></div><button id="closeMenu" class="icon" aria-label="Cerrar capítulos">×</button></header>
+ <div id="chapterList"></div>
+ <p class="menu-hint">Elegí cualquier capítulo para continuar desde ese momento.</p>
+</dialog>
+<script src="captions.js" defer></script><script src="app.js" defer></script><script src="backend.js" defer></script><script src="feedback.js" defer></script>
+</body></html>
